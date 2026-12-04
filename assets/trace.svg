@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="264" viewBox="0 0 980 264" role="img" aria-labelledby="name description">
+  <title id="name">yuye05 · 工作流验证</title>
+  <desc id="description">本科生，开发小工具，研究工作流里的规则。测试通过后再次编辑，交付前需要重测。</desc>
+  <defs>
+    <linearGradient id="ink" x2="1" y2=".6" gradientUnits="objectBoundingBox">
+      <stop stop-color="#29283e"/><stop offset=".54" stop-color="#252438"/><stop offset="1" stop-color="#3b2b3d"/>
+    </linearGradient>
+    <linearGradient id="thread"><stop stop-color="#CABBD7"/><stop offset=".5" stop-color="#F9C5AC"/><stop offset="1" stop-color="#FF9875"/></linearGradient>
+    <pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#CCBDD5" opacity=".27"/></pattern>
+    <path id="contour" d="M-100 36 C25 -14 70 -18 146 12 S280 64 365 23 S495 -42 600 -3 S714 60 817 23 S954 -40 1100 -8"/>
+    <path id="route" d="M39 92 H103 C137 92 126 43 162 43 H231 C269 43 254 92 294 92 H359"/>
+    <style>
+      .cn {font-family:'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif}
+      .mono {font-family:Consolas,'Courier New',monospace}
+      .cursor {offset-path:path('M39 92 H103 C137 92 126 43 162 43 H231 C269 43 254 92 294 92 H359');offset-distance:100%;offset-rotate:0deg}
+      @media (prefers-reduced-motion:no-preference) {
+        .cursor {animation:travel 4s ease-in-out 1 both}
+        @keyframes travel {0%,12%{offset-distance:0%} 46%,59%{offset-distance:49%} 94%,100%{offset-distance:100%}}
+      }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" rx="14" fill="url(#ink)"/>
+  <svg width="100%" height="100%" viewBox="0 0 980 264" overflow="hidden">
+    <g transform="translate(0 244)" fill="none" stroke="#BC8C9C" stroke-width=".8" opacity=".24">
+      <use href="#contour" y="0"/>
+      <use href="#contour" y="5"/>
+      <use href="#contour" y="10"/>
+      <use href="#contour" y="15"/>
+      <use href="#contour" y="20"/>
+      <use href="#contour" y="25"/>
+      <use href="#contour" y="30"/>
+      <use href="#contour" y="35"/>
+      <use href="#contour" y="40"/>
+      <use href="#contour" y="45"/>
+    </g>
+    <rect x="461" y="15" width="501" height="224" fill="url(#grid)"/>
+    <g transform="translate(44 42)" fill="#FF9875">
+      <path d="M0 0 7 -2 9 -10 12 -2 20 0 12 3 9 11 7 3Z"/>
+      <path d="m23 -8 3 -1 1 -4 1 4 4 1 -4 1 -1 4 -1 -4Z" opacity=".72"/>
+    </g>
+    <text class="mono" x="86" y="46" fill="#DDCBD3" font-size="14" letter-spacing="2">WangJimmy</text>
+    <text x="41" y="145" fill="#FFF2DF" font-family="Georgia,'Times New Roman',serif" font-size="113" font-weight="bold" font-style="italic" letter-spacing="-6">yuye<tspan fill="#FFA581">05</tspan></text>
+    <text class="cn" x="44" y="202" fill="#FFF2DF" font-size="20">本科生 · 开发小工具，研究工作流里的规则</text>
+    <g transform="translate(485 46) scale(1.09)">
+      <use href="#route" fill="none" stroke="#191925" stroke-width="10"/>
+      <use href="#route" fill="none" stroke="url(#thread)" stroke-width="3.5"/>
+      <g fill="#302d42" stroke="#DCCFDF" stroke-width="2">
+        <circle cx="39" cy="92" r="20"/><circle cx="198" cy="43" r="20"/>
+        <circle cx="359" cy="92" r="22" stroke="#FF9875"/>
+      </g>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7">
+        <path d="m30 92 6 6 12 -13" stroke="#FFF2DF"/>
+        <path d="m189 51 2 -7 12 -12 5 5 -12 12 -7 2Z m12 -17 5 5" stroke="#FFF2DF"/>
+        <path d="M367 89a9 9 0 1 0 0 8 M367 82v8h-8" stroke="#FFB395"/>
+      </g>
+      <g class="cn" font-size="17" font-weight="600" text-anchor="middle" fill="#FFF2DF">
+        <text x="39" y="139">测试通过</text><text x="198" y="89">再次编辑</text><text x="359" y="139" fill="#FFC3A9">交付前重测</text>
+      </g>
+      <!-- The ring follows the recorded actions; the icons remain readable at every frame. -->
+      <g class="cursor" fill="none" stroke="#FFAA87"><circle r="26" stroke-width="2" opacity=".85"/><circle r="30" stroke-width=".8" opacity=".45"/></g>
+    </g>
+  </svg>
+</svg>
